@@ -1,0 +1,64 @@
+body {
+font-family: Arial;
+margin: 0;
+background: #0f172a;
+color: white;
+}
+
+header {
+text-align: center;
+padding: 50px;
+background: linear-gradient(45deg,#2563eb,#06b6d4);
+}
+
+nav {
+text-align: center;
+padding: 15px;
+background: #020617;
+}
+
+nav a {
+color: white;
+margin: 10px;
+text-decoration: none;
+font-weight: bold;
+}
+
+section {
+padding: 50px;
+text-align: center;
+}
+
+.skills div {
+background: #1e293b;
+margin: 10px;
+padding: 15px;
+display: inline-block;
+border-radius: 8px;
+}
+
+.certificates img {
+width: 300px;
+margin: 15px;
+border-radius: 10px;
+}
+
+.projects {
+display: flex;
+justify-content: center;
+gap: 20px;
+flex-wrap: wrap;
+}
+
+.card {
+background: #1e293b;
+padding: 20px;
+border-radius: 10px;
+width: 250px;
+}
+
+footer {
+text-align: center;
+padding: 20px;
+background: #020617;
+}
